@@ -116,7 +116,6 @@ The app includes `passenger_wsgi.py` for hosts that use Phusion Passenger, such 
 ├── passenger_wsgi.py
 ├── requirements.txt
 ├── .env.example
-├── LICENSE
 └── README.md
 ```
 
