@@ -28,7 +28,7 @@
 |---|---|
 | ![Login page](docs/screenshots/login.png) | ![Upload page](docs/screenshots/upload.png) |
 
-*Screenshots are from the project version built for RENS. Running this repository uses made-up sample data, so figures and some styling differ.*
+*Running this repository uses made-up sample data, so figures and some styling differ.*
 
 Only two original graphs are included in [`examples/`](examples/), as a sample of the output.
 
