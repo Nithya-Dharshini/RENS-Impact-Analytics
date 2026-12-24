@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.db
+logs/
+*.log
+tmp/
+.DS_Store
+app/templates/graphs/*.html
+app/datasets/raw/*_raw.*

@@ -1,0 +1,121 @@
+Date,TIme,Hours,Organisation,Description,Regularity,Activity Type,Access,Workstreams,Scale,Engagement,Output,Attendance,Location
+27-Feb-25,10.00-12.00,1.0,Org 24,Sample activity 001,Initiative,Event,Restricted,Social Justice,Large,Meaningful,Unknown,Attended,In Person
+05-Aug-25,10.00-12.00,1.0,Org 01,Sample activity 002,Once,Event,Restricted,Racial Justice,Large,Meaningful,Unknown,Monitored,Main Venue
+18-Aug-25,10.00-12.00,2.0,Org 26,Sample activity 003,Once,Event,Public,Cultural Justice,Medium,Meaningful,Meaningful,Monitored,Main Venue
+17-Feb-25,10.00-12.00,3.0,Org 04,Sample activity 004,Initiative,Discussion,Open,Racial Justice,Large,Nominal,Unknown,Attended,Online
+10-Feb-25,10.00-12.00,2.0,Org 27,Sample activity 005,Project,Learning,Open,Social Justice,Large,Meaningful,Meaningful,Attended,Online
+10-Feb-25,10.00-12.00,1.5,Org 28,Sample activity 006,Once,Consultation,Open,Culture,Large,Nominal,Meaningful,Monitored,Online
+18-Apr-25,10.00-12.00,2.0,Org 23,Sample activity 007,Project,Workshop,Targetted,Social Justice,Large,Recruitment,Meaningful,Attended,Online
+14-Jul-25,10.00-12.00,2.0,Org 30,Sample activity 008,Project,Workshop,Restricted,Cultural Justice,Small,Meaningful,Meaningful,Monitored,Online
+18-May-25,10.00-12.00,1.0,Org 07,Sample activity 009,Project,Workshop,Open,Social Justice,Large,Nominal,Tangential,Monitored,Main Venue
+16-May-25,10.00-12.00,1.5,Org 08,Sample activity 010,Project,Learning,Open,Culture,Large,Nominal,Tangential,Attended,Main Venue
+18-Sep-25,10.00-12.00,3.0,Org 03,Sample activity 011,Once,Meeting,Restricted,Social Justice,Large,Nominal,Unknown,Attended,Online
+15-Jul-25,10.00-12.00,3.0,Org 17,Sample activity 012,Initiative,Learning,Targetted,Racial Justice,Large,Recruitment,Tangential,Monitored,Main Venue
+31-May-25,10.00-12.00,3.0,Org 06,Sample activity 013,Initiative,Meeting,Open,Social Justice,Large,Meaningful,Unknown,Monitored,In Person
+17-Sep-25,10.00-12.00,1.5,Org 05,Sample activity 014,Initiative,Event,Targetted,Cultural Justice,Medium,Meaningful,Meaningful,Monitored,Online
+03-May-25,10.00-12.00,1.0,Org 08,Sample activity 015,Project,Meeting,Targetted,Culture,Small,Recruitment,Meaningful,Attended,In Person
+01-Sep-25,10.00-12.00,1.5,Org 09,Sample activity 016,Project,Learning,Public,Social Justice,Large,Recruitment,Unknown,Attended,In Person
+09-Jun-25,10.00-12.00,3.0,Org 22,Sample activity 017,Project,Discussion,Public,Culture,Small,Meaningful,Meaningful,Attended,Online
+11-Jan-25,10.00-12.00,1.5,Org 19,Sample activity 018,Once,Meeting,Targetted,Racial Justice,Small,Meaningful,Meaningful,Monitored,Main Venue
+21-Sep-25,10.00-12.00,1.5,Org 09,Sample activity 019,Project,Consultation,Restricted,Social Justice,Large,Recruitment,Unknown,Monitored,Main Venue
+31-Aug-25,10.00-12.00,3.0,Org 07,Sample activity 020,Once,Meeting,Public,Cultural Justice,Medium,Nominal,Tangential,Attended,In Person
+20-Feb-25,10.00-12.00,1.0,Org 13,Sample activity 021,Project,Discussion,Targetted,Social Justice,Small,Meaningful,Unknown,Monitored,Main Venue
+05-Aug-25,10.00-12.00,1.5,Org 09,Sample activity 022,Initiative,Event,Targetted,Culture,Large,Meaningful,Meaningful,Attended,Main Venue
+02-May-25,10.00-12.00,1.5,Org 14,Sample activity 023,Initiative,Consultation,Restricted,Culture,Small,Meaningful,Tangential,Attended,Online
+16-May-25,10.00-12.00,3.0,Org 10,Sample activity 024,Initiative,Workshop,Public,Social Justice,Small,Nominal,Meaningful,Attended,In Person
+05-Oct-25,10.00-12.00,1.0,Org 24,Sample activity 025,Initiative,Meeting,Targetted,Culture,Large,Recruitment,Meaningful,Attended,In Person
+11-Feb-25,10.00-12.00,1.5,Org 03,Sample activity 026,Project,Meeting,Restricted,Culture,Small,Recruitment,Meaningful,Attended,In Person
+11-Feb-25,10.00-12.00,3.0,Org 22,Sample activity 027,Project,Learning,Open,Cultural Justice,Small,Recruitment,Unknown,Monitored,Main Venue
+16-May-25,10.00-12.00,3.0,Org 05,Sample activity 028,Project,Workshop,Open,Culture,Medium,Meaningful,Meaningful,Monitored,In Person
+16-Oct-25,10.00-12.00,1.0,Org 03,Sample activity 029,Project,Event,Open,Social Justice,Medium,Meaningful,Meaningful,Monitored,Online
+22-Mar-25,10.00-12.00,3.0,Org 27,Sample activity 030,Project,Workshop,Open,Racial Justice,Large,Recruitment,Tangential,Attended,Main Venue
+16-May-25,10.00-12.00,1.0,Org 29,Sample activity 031,Once,Workshop,Restricted,Cultural Justice,Medium,Recruitment,Meaningful,Monitored,Main Venue
+16-May-25,10.00-12.00,3.0,Org 09,Sample activity 032,Once,Meeting,Public,Cultural Justice,Small,Meaningful,Tangential,Attended,In Person
+15-May-25,10.00-12.00,1.5,Org 24,Sample activity 033,Initiative,Learning,Public,Racial Justice,Small,Meaningful,Unknown,Attended,In Person
+19-Jan-25,10.00-12.00,2.0,Org 19,Sample activity 034,Project,Event,Public,Social Justice,Small,Nominal,Tangential,Attended,Online
+18-Apr-25,10.00-12.00,1.5,Org 22,Sample activity 035,Once,Discussion,Public,Social Justice,Small,Meaningful,Meaningful,Monitored,Main Venue
+02-Apr-25,10.00-12.00,2.0,Org 26,Sample activity 036,Initiative,Workshop,Restricted,Cultural Justice,Small,Recruitment,Meaningful,Monitored,Main Venue
+29-Aug-25,10.00-12.00,1.5,Org 07,Sample activity 037,Initiative,Discussion,Open,Social Justice,Small,Meaningful,Unknown,Attended,Online
+18-Jun-25,10.00-12.00,2.0,Org 28,Sample activity 038,Once,Discussion,Open,Culture,Large,Recruitment,Tangential,Attended,Main Venue
+14-May-25,10.00-12.00,1.5,Org 19,Sample activity 039,Initiative,Meeting,Targetted,Culture,Medium,Recruitment,Tangential,Monitored,In Person
+19-Sep-25,10.00-12.00,1.0,Org 13,Sample activity 040,Project,Event,Open,Racial Justice,Large,Nominal,Meaningful,Attended,Online
+09-Aug-25,10.00-12.00,1.0,Org 22,Sample activity 041,Initiative,Learning,Open,Racial Justice,Large,Nominal,Unknown,Monitored,In Person
+29-Jul-25,10.00-12.00,2.0,Org 13,Sample activity 042,Project,Discussion,Restricted,Social Justice,Medium,Recruitment,Tangential,Attended,In Person
+19-Oct-25,10.00-12.00,2.0,Org 13,Sample activity 043,Project,Meeting,Open,Cultural Justice,Small,Nominal,Unknown,Monitored,Online
+15-Aug-25,10.00-12.00,3.0,Org 22,Sample activity 044,Once,Learning,Public,Social Justice,Large,Meaningful,Tangential,Monitored,Main Venue
+01-May-25,10.00-12.00,2.0,Org 08,Sample activity 045,Once,Event,Targetted,Racial Justice,Small,Nominal,Unknown,Attended,Online
+01-Aug-25,10.00-12.00,1.5,Org 23,Sample activity 046,Project,Consultation,Public,Culture,Small,Meaningful,Unknown,Attended,Main Venue
+06-Aug-25,10.00-12.00,1.5,Org 06,Sample activity 047,Project,Learning,Public,Racial Justice,Large,Meaningful,Meaningful,Monitored,Main Venue
+26-Aug-25,10.00-12.00,2.0,Org 25,Sample activity 048,Initiative,Learning,Public,Culture,Small,Recruitment,Tangential,Monitored,Online
+07-May-25,10.00-12.00,2.0,Org 25,Sample activity 049,Project,Consultation,Restricted,Cultural Justice,Medium,Meaningful,Unknown,Monitored,Main Venue
+20-May-25,10.00-12.00,2.0,Org 11,Sample activity 050,Project,Meeting,Restricted,Social Justice,Small,Nominal,Unknown,Attended,In Person
+20-Apr-25,10.00-12.00,1.0,Org 14,Sample activity 051,Initiative,Discussion,Public,Culture,Small,Meaningful,Tangential,Monitored,In Person
+11-Jan-25,10.00-12.00,3.0,Org 16,Sample activity 052,Once,Discussion,Open,Culture,Medium,Recruitment,Unknown,Attended,Online
+23-Apr-25,10.00-12.00,2.0,Org 14,Sample activity 053,Initiative,Meeting,Public,Cultural Justice,Large,Recruitment,Tangential,Attended,Online
+07-Mar-25,10.00-12.00,1.0,Org 30,Sample activity 054,Initiative,Learning,Targetted,Racial Justice,Large,Nominal,Meaningful,Monitored,Main Venue
+26-Jan-25,10.00-12.00,2.0,Org 13,Sample activity 055,Initiative,Event,Public,Cultural Justice,Medium,Nominal,Tangential,Monitored,Online
+11-Feb-25,10.00-12.00,3.0,Org 01,Sample activity 056,Project,Learning,Targetted,Cultural Justice,Small,Recruitment,Meaningful,Attended,Main Venue
+07-May-25,10.00-12.00,1.5,Org 27,Sample activity 057,Once,Learning,Restricted,Social Justice,Small,Nominal,Unknown,Attended,In Person
+22-Apr-25,10.00-12.00,3.0,Org 23,Sample activity 058,Initiative,Discussion,Restricted,Racial Justice,Small,Nominal,Meaningful,Attended,Online
+22-Oct-25,10.00-12.00,3.0,Org 13,Sample activity 059,Project,Event,Targetted,Social Justice,Small,Recruitment,Tangential,Attended,In Person
+22-Jan-25,10.00-12.00,2.0,Org 18,Sample activity 060,Initiative,Workshop,Open,Racial Justice,Large,Recruitment,Tangential,Attended,Online
+08-Sep-25,10.00-12.00,1.0,Org 14,Sample activity 061,Initiative,Workshop,Public,Social Justice,Medium,Meaningful,Unknown,Monitored,In Person
+03-Oct-25,10.00-12.00,3.0,Org 15,Sample activity 062,Initiative,Workshop,Open,Cultural Justice,Small,Meaningful,Tangential,Monitored,Main Venue
+26-Aug-25,10.00-12.00,3.0,Org 11,Sample activity 063,Once,Consultation,Open,Social Justice,Medium,Meaningful,Tangential,Monitored,Online
+24-May-25,10.00-12.00,2.0,Org 18,Sample activity 064,Once,Learning,Restricted,Racial Justice,Small,Recruitment,Tangential,Monitored,In Person
+04-May-25,10.00-12.00,3.0,Org 21,Sample activity 065,Project,Consultation,Public,Racial Justice,Small,Nominal,Meaningful,Monitored,In Person
+05-May-25,10.00-12.00,2.0,Org 22,Sample activity 066,Project,Discussion,Public,Cultural Justice,Medium,Recruitment,Unknown,Monitored,Online
+21-Aug-25,10.00-12.00,2.0,Org 10,Sample activity 067,Initiative,Event,Targetted,Social Justice,Medium,Meaningful,Unknown,Attended,Main Venue
+21-Apr-25,10.00-12.00,3.0,Org 09,Sample activity 068,Project,Learning,Open,Racial Justice,Small,Nominal,Meaningful,Monitored,Main Venue
+04-Jun-25,10.00-12.00,1.0,Org 23,Sample activity 069,Project,Event,Open,Racial Justice,Small,Recruitment,Tangential,Attended,In Person
+09-Sep-25,10.00-12.00,1.0,Org 28,Sample activity 070,Once,Learning,Open,Culture,Medium,Nominal,Tangential,Attended,Main Venue
+10-May-25,10.00-12.00,3.0,Org 04,Sample activity 071,Once,Consultation,Public,Racial Justice,Large,Recruitment,Unknown,Attended,Main Venue
+18-Mar-25,10.00-12.00,2.0,Org 03,Sample activity 072,Once,Meeting,Public,Social Justice,Large,Nominal,Tangential,Monitored,Online
+29-Oct-25,10.00-12.00,3.0,Org 10,Sample activity 073,Project,Learning,Targetted,Racial Justice,Small,Recruitment,Meaningful,Monitored,In Person
+11-Feb-25,10.00-12.00,1.5,Org 08,Sample activity 074,Once,Learning,Targetted,Social Justice,Small,Nominal,Tangential,Monitored,Online
+17-Jan-25,10.00-12.00,1.5,Org 10,Sample activity 075,Project,Discussion,Public,Racial Justice,Large,Meaningful,Tangential,Attended,Online
+28-Feb-25,10.00-12.00,1.5,Org 21,Sample activity 076,Once,Discussion,Restricted,Racial Justice,Small,Meaningful,Tangential,Monitored,Online
+05-Mar-25,10.00-12.00,3.0,Org 23,Sample activity 077,Initiative,Workshop,Public,Cultural Justice,Large,Recruitment,Tangential,Monitored,Main Venue
+21-Jan-25,10.00-12.00,3.0,Org 24,Sample activity 078,Initiative,Learning,Open,Racial Justice,Small,Meaningful,Unknown,Attended,In Person
+18-May-25,10.00-12.00,1.0,Org 25,Sample activity 079,Once,Consultation,Public,Cultural Justice,Small,Recruitment,Tangential,Monitored,Main Venue
+29-Aug-25,10.00-12.00,2.0,Org 14,Sample activity 080,Initiative,Discussion,Targetted,Social Justice,Medium,Nominal,Unknown,Monitored,Online
+25-Jul-25,10.00-12.00,1.0,Org 15,Sample activity 081,Once,Discussion,Open,Cultural Justice,Small,Nominal,Unknown,Attended,In Person
+05-Oct-25,10.00-12.00,3.0,Org 14,Sample activity 082,Once,Event,Open,Culture,Large,Nominal,Meaningful,Attended,Online
+09-Oct-25,10.00-12.00,1.5,Org 30,Sample activity 083,Initiative,Consultation,Public,Racial Justice,Small,Recruitment,Unknown,Attended,In Person
+23-Mar-25,10.00-12.00,2.0,Org 18,Sample activity 084,Once,Learning,Public,Racial Justice,Small,Meaningful,Tangential,Attended,In Person
+20-Mar-25,10.00-12.00,3.0,Org 30,Sample activity 085,Project,Discussion,Open,Culture,Medium,Nominal,Meaningful,Monitored,In Person
+16-Mar-25,10.00-12.00,3.0,Org 07,Sample activity 086,Project,Learning,Restricted,Racial Justice,Medium,Nominal,Tangential,Monitored,Main Venue
+25-May-25,10.00-12.00,2.0,Org 27,Sample activity 087,Project,Learning,Public,Social Justice,Medium,Recruitment,Tangential,Monitored,Online
+10-Oct-25,10.00-12.00,3.0,Org 15,Sample activity 088,Initiative,Event,Restricted,Culture,Small,Nominal,Meaningful,Monitored,In Person
+31-Aug-25,10.00-12.00,3.0,Org 13,Sample activity 089,Project,Workshop,Restricted,Culture,Small,Meaningful,Unknown,Monitored,Main Venue
+14-Aug-25,10.00-12.00,1.0,Org 17,Sample activity 090,Initiative,Meeting,Restricted,Culture,Large,Meaningful,Meaningful,Monitored,Online
+23-Jun-25,10.00-12.00,3.0,Org 21,Sample activity 091,Once,Discussion,Public,Cultural Justice,Large,Recruitment,Tangential,Attended,In Person
+05-Feb-25,10.00-12.00,1.5,Org 21,Sample activity 092,Project,Discussion,Restricted,Racial Justice,Medium,Meaningful,Unknown,Attended,Online
+27-Mar-25,10.00-12.00,2.0,Org 29,Sample activity 093,Once,Meeting,Open,Racial Justice,Medium,Nominal,Tangential,Monitored,Main Venue
+06-May-25,10.00-12.00,3.0,Org 19,Sample activity 094,Project,Event,Restricted,Social Justice,Small,Recruitment,Tangential,Attended,Online
+26-Oct-25,10.00-12.00,1.5,Org 08,Sample activity 095,Initiative,Workshop,Open,Culture,Medium,Recruitment,Meaningful,Monitored,Online
+07-Oct-25,10.00-12.00,1.5,Org 03,Sample activity 096,Initiative,Discussion,Open,Culture,Large,Nominal,Tangential,Monitored,Main Venue
+16-Jul-25,10.00-12.00,3.0,Org 04,Sample activity 097,Once,Consultation,Open,Cultural Justice,Large,Nominal,Meaningful,Monitored,Online
+05-Jan-25,10.00-12.00,1.0,Org 30,Sample activity 098,Project,Workshop,Public,Cultural Justice,Small,Recruitment,Tangential,Attended,In Person
+08-Apr-25,10.00-12.00,2.0,Org 22,Sample activity 099,Project,Workshop,Restricted,Racial Justice,Large,Recruitment,Meaningful,Monitored,Online
+18-Jan-25,10.00-12.00,2.0,Org 24,Sample activity 100,Once,Meeting,Open,Cultural Justice,Large,Nominal,Meaningful,Attended,Main Venue
+04-Oct-25,10.00-12.00,2.0,Org 17,Sample activity 101,Project,Discussion,Restricted,Cultural Justice,Medium,Nominal,Unknown,Monitored,Main Venue
+28-Aug-25,10.00-12.00,1.0,Org 05,Sample activity 102,Once,Workshop,Public,Cultural Justice,Small,Nominal,Meaningful,Monitored,In Person
+05-Mar-25,10.00-12.00,3.0,Org 12,Sample activity 103,Project,Workshop,Open,Culture,Large,Nominal,Meaningful,Attended,Online
+13-Jan-25,10.00-12.00,2.0,Org 30,Sample activity 104,Project,Event,Targetted,Culture,Large,Nominal,Unknown,Monitored,Main Venue
+13-Mar-25,10.00-12.00,1.0,Org 02,Sample activity 105,Initiative,Consultation,Targetted,Racial Justice,Small,Recruitment,Meaningful,Monitored,Online
+09-Jul-25,10.00-12.00,3.0,Org 19,Sample activity 106,Project,Workshop,Restricted,Culture,Large,Meaningful,Tangential,Monitored,Online
+17-Jan-25,10.00-12.00,2.0,Org 07,Sample activity 107,Initiative,Consultation,Restricted,Cultural Justice,Small,Recruitment,Tangential,Monitored,Main Venue
+23-Jul-25,10.00-12.00,2.0,Org 07,Sample activity 108,Once,Consultation,Targetted,Social Justice,Large,Recruitment,Unknown,Attended,Main Venue
+20-Jun-25,10.00-12.00,1.5,Org 05,Sample activity 109,Project,Event,Targetted,Social Justice,Large,Meaningful,Meaningful,Monitored,Main Venue
+02-Jan-25,10.00-12.00,2.0,Org 28,Sample activity 110,Once,Event,Open,Social Justice,Small,Recruitment,Meaningful,Attended,Main Venue
+03-Jul-25,10.00-12.00,1.5,Org 19,Sample activity 111,Initiative,Meeting,Restricted,Cultural Justice,Small,Meaningful,Unknown,Monitored,In Person
+28-Feb-25,10.00-12.00,1.0,Org 16,Sample activity 112,Initiative,Discussion,Targetted,Culture,Large,Meaningful,Unknown,Attended,In Person
+24-Sep-25,10.00-12.00,2.0,Org 15,Sample activity 113,Project,Meeting,Targetted,Culture,Medium,Nominal,Unknown,Attended,Online
+16-Aug-25,10.00-12.00,1.0,Org 29,Sample activity 114,Once,Discussion,Restricted,Racial Justice,Small,Nominal,Unknown,Monitored,Online
+29-Sep-25,10.00-12.00,2.0,Org 15,Sample activity 115,Project,Learning,Public,Racial Justice,Large,Meaningful,Unknown,Attended,Online
+20-Aug-25,10.00-12.00,1.5,Org 14,Sample activity 116,Initiative,Consultation,Public,Culture,Large,Meaningful,Tangential,Monitored,Online
+11-May-25,10.00-12.00,2.0,Org 05,Sample activity 117,Project,Consultation,Targetted,Racial Justice,Small,Meaningful,Tangential,Attended,In Person
+10-Jul-25,10.00-12.00,1.5,Org 18,Sample activity 118,Once,Learning,Open,Racial Justice,Medium,Nominal,Unknown,Monitored,In Person
+27-Jan-25,10.00-12.00,2.0,Org 20,Sample activity 119,Initiative,Discussion,Targetted,Social Justice,Small,Recruitment,Tangential,Attended,Main Venue
+29-Jun-25,10.00-12.00,2.0,Org 04,Sample activity 120,Initiative,Learning,Restricted,Culture,Large,Recruitment,Unknown,Attended,In Person
