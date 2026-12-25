@@ -24,9 +24,13 @@
 
 ![Bubble chart, Sankey diagram, heatmap and priority chart](docs/screenshots/charts.png)
 
-| Login | Upload data |
-|---|---|
-| ![Login page](docs/screenshots/login.png) | ![Upload page](docs/screenshots/upload.png) |
+**Login**
+
+![Login page](docs/screenshots/login.png)
+
+**Upload data**
+
+![Upload page](docs/screenshots/upload.png)
 
 *Running this repository uses made-up sample data, so figures and some styling differ.*
 
