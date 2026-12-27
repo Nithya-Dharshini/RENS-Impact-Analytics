@@ -18,7 +18,7 @@
 
 **Dashboard**
 
-![Dashboard with charts and public/private controls](docs/screenshots/dashboard.png)
+![Dashboard with charts and public/private controls](docs/screenshots/dashboard_1.png)
 
 **Login**
 
