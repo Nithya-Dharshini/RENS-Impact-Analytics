@@ -20,10 +20,6 @@
 
 ![Dashboard with charts and public/private controls](docs/screenshots/dashboard.png)
 
-**More charts**
-
-![Bubble chart, Sankey diagram, heatmap and priority chart](docs/screenshots/charts.png)
-
 **Login**
 
 ![Login page](docs/screenshots/login.png)
